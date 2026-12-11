@@ -230,4 +230,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 .mm-app-header h1[tabindex="-1"]:focus{outline:none}
 
-</style></head><body><div id="root"></div><script src="./atlas-nav-1.js"></script><script src="./atlas-nav-2.js"></script><script src="./atlas-nav-3.js"></script><script src="./atlas-nav-4.js"></script><script>(async()=>{const b=Uint8Array.from(atob(window.atlasNav.join('')),c=>c.charCodeAt(0));const u=URL.createObjectURL(new Blob([await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()],{type:'text/javascript'}));const s=document.createElement('script');s.src=u;s.onload=()=>URL.revokeObjectURL(u);document.body.append(s)})().catch(()=>{document.getElementById('root').textContent='No se ha podido cargar el mapa. Prueba con un navegador actualizado.'});</script></body></html>
+.mm-contribution{max-width:760px}
+.mm-contribution-fields{margin:18px 0 0;padding:0;border:0;min-width:0}
+.mm-contribution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.mm-contribution-grid label{display:grid;gap:4px;color:#593a30;font-size:14px;font-weight:650}
+.mm-contribution-grid :is(input,select){min-width:0;width:100%;max-width:100%;min-height:44px;box-sizing:border-box;border:1px solid #cdbdaf;border-radius:6px;background:#fffbf6;color:#3a2520;font:500 16px/1.3 'Public Sans',system-ui,sans-serif;padding:8px 10px}
+.mm-contribution-mode{margin:17px 0;padding:11px 13px 9px;border:1px solid #dacbc1;border-radius:6px;min-width:0;background:#f8f2ea}
+.mm-contribution-mode legend{padding:0 4px;font-weight:650;color:#593a30}
+.mm-contribution-mode label{display:flex;align-items:center;gap:8px;min-height:40px;color:#3a2520;cursor:pointer;font-size:14px}
+.mm-contribution-mode input{accent-color:#913f2c;width:17px;height:17px;flex:0 0 auto}
+.mm-contribution-privacy{font-size:13px;color:#694e45;margin:14px 0;line-height:1.5}
+.mm-contribution-privacy a{color:#793427;white-space:normal}
+.mm-contribution-send{min-height:44px;padding:8px 15px;border:1px solid #783224;border-radius:6px;background:#913f2c;color:#fffaf4;font:650 15px/1.25 'Public Sans',system-ui,sans-serif;cursor:pointer}
+.mm-contribution-send:disabled{opacity:.68;cursor:wait}
+.mm-contribution :is(input,select,button,a):focus-visible{outline:2px solid #913f2c;outline-offset:2px}
+.mm-contribution-status p{margin:12px 0 0;font-weight:630;color:#3a6053}
+.mm-contribution-status [role=alert]{color:#8e321e}
+@media(max-width:680px){.mm-contribution-grid{grid-template-columns:minmax(0,1fr)}}
+
+</style></head><body><div id="root"></div><script src="./atlas-form-1.js"></script><script src="./atlas-form-2.js"></script><script src="./atlas-form-3.js"></script><script src="./atlas-form-4.js"></script><script>(async()=>{const b=Uint8Array.from(atob(window.atlasForm.join('')),c=>c.charCodeAt(0));const u=URL.createObjectURL(new Blob([await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()],{type:'text/javascript'}));const s=document.createElement('script');s.src=u;s.onload=()=>URL.revokeObjectURL(u);document.body.append(s)})().catch(()=>{document.getElementById('root').textContent='No se ha podido cargar el mapa. Prueba con un navegador actualizado.'});</script></body></html>
